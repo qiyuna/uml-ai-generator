@@ -1,0 +1,28 @@
+{
+  "name": "uml-draw",
+  "version": "0.1.0",
+  "description": "Generate UML-style Mermaid diagrams from natural language with DeepSeek.",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/deepseek": "^1.0.30",
+    "ai": "^5.0.89",
+    "html-to-image": "^1.11.13",
+    "mermaid": "^11.15.0",
+    "next": "^16.0.7",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
